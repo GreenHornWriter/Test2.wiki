@@ -3,6 +3,8 @@
 
 # My First Heading
 
+![Windows](35568.png)
+
 |Settings|Manager|Insight|
 ---|---|---
 |Configure your Manager Settings.|Set up your restaurant.|View analytics from your venue.|
