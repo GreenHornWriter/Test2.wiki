@@ -1,4 +1,5 @@
-Welcome to the Test2 wiki!
+#Table of Contents
+1. [My Second Heading](##My-Second-Heading)
 
 # My First Heading
 
