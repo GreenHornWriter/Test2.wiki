@@ -4,7 +4,7 @@ Welcome to the Test2 wiki!
 
 |Settings|Manager|Insight|
 ---|---|---
-|Configure your TC manager.|Set up your restaurant.|View analytics from your venue.|
+|Configure your Manager Settings.|Set up your restaurant.|View analytics from your venue.|
 
 ## My Second Heading
 
